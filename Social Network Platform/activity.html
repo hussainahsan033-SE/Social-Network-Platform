@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Activity - SocialX</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#3b82f6;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#64748b;
+  --border:#e5e7eb;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+
+body{background:var(--bg);color:var(--text);}
+
+/* TOPBAR */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 20px;
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.logo{
+  font-size:20px;
+  font-weight:400;
+  color:#111; /* SocialX BLACK FIX */
+  letter-spacing:0.5px;
+}
+
+.back-btn{
+  background:var(--primary);
+  color:#fff;
+  padding:8px 14px;
+  border-radius:10px;
+  text-decoration:none;
+  font-size:13px;
+}
+
+.container{
+  max-width:900px;
+  margin:20px auto;
+  padding:0 15px;
+}
+
+h2{font-weight:400;margin-bottom:10px;}
+
+/* SEARCH */
+.search{
+  width:100%;
+  padding:10px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  margin-bottom:15px;
+  outline:none;
+}
+
+/* TABS */
+.tabs{
+  display:flex;
+  gap:8px;
+  flex-wrap:wrap;
+  margin-bottom:15px;
+}
+
+.tab{
+  padding:8px 12px;
+  border-radius:20px;
+  border:1px solid var(--border);
+  background:#fff;
+  cursor:pointer;
+  font-size:13px;
+  transition:0.3s;
+}
+
+.tab.active{
+  background:var(--primary);
+  color:#fff;
+}
+
+/* NOTIFICATION CARD */
+.card{
+  background:#fff;
+  padding:12px;
+  border-radius:14px;
+  margin-bottom:10px;
+  box-shadow:var(--shadow);
+  display:flex;
+  gap:12px;
+  align-items:center;
+  position:relative;
+  transition:0.3s;
+}
+
+.card:hover{transform:translateY(-3px);}
+
+.card img{
+  width:45px;
+  height:45px;
+  border-radius:50%;
+}
+
+.icon{
+  width:40px;
+  height:40px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:50%;
+  background:#eff6ff;
+  color:var(--primary);
+}
+
+.text{flex:1;}
+.text h4{font-size:14px;font-weight:400;}
+.text p{font-size:12px;color:var(--muted);}
+
+.time{font-size:11px;color:var(--muted);}
+
+/* UNREAD */
+.card.unread{
+  border-left:3px solid var(--primary);
+  background:#f0f7ff;
+}
+
+/* DOT */
+.dot{
+  width:8px;
+  height:8px;
+  background:var(--primary);
+  border-radius:50%;
+  position:absolute;
+  right:10px;
+  top:50%;
+  transform:translateY(-50%);
+}
+
+/* TOAST */
+.toast{
+  position:fixed;
+  bottom:20px;
+  left:50%;
+  transform:translateX(-50%);
+  background:#111;
+  color:#fff;
+  padding:10px 14px;
+  border-radius:10px;
+  font-size:13px;
+  opacity:0;
+  transition:0.3s;
+}
+
+.toast.show{opacity:1;bottom:30px;}
+
+.hidden{display:none;}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">SocialX</div>
+  <a class="back-btn" href="index.html"><i class="fa fa-arrow-left"></i> Back</a>
+</div>
+
+<div class="container">
+
+<h2>Activity</h2>
+
+<input class="search" id="search" placeholder="Search activity...">
+
+<div class="tabs">
+  <div class="tab active" data-type="all">All</div>
+  <div class="tab" data-type="like">Likes</div>
+  <div class="tab" data-type="comment">Comments</div>
+  <div class="tab" data-type="follow">Follows</div>
+  <div class="tab" data-type="system">System</div>
+</div>
+
+<!-- LIKE -->
+<div class="card unread" data-type="like">
+  <div class="icon"><i class="fa fa-heart"></i></div>
+  <div class="text">
+    <h4>Ali liked your post</h4>
+    <p>New engagement on your post</p>
+  </div>
+  <div class="time">1m</div>
+  <div class="dot"></div>
+</div>
+
+<!-- COMMENT -->
+<div class="card unread" data-type="comment">
+  <img src="https://i.pravatar.cc/40?img=2">
+  <div class="text">
+    <h4>Sara commented</h4>
+    <p>"Amazing work 🔥"</p>
+  </div>
+  <div class="time">5m</div>
+  <div class="dot"></div>
+</div>
+
+<!-- FOLLOW -->
+<div class="card" data-type="follow">
+  <div class="icon"><i class="fa fa-user-plus"></i></div>
+  <div class="text">
+    <h4>Ahmed started following you</h4>
+    <p>You have a new follower</p>
+  </div>
+  <div class="time">20m</div>
+</div>
+
+<!-- SYSTEM -->
+<div class="card" data-type="system">
+  <div class="icon"><i class="fa fa-bell"></i></div>
+  <div class="text">
+    <h4>System update completed</h4>
+    <p>New features added</p>
+  </div>
+  <div class="time">1h</div>
+</div>
+
+</div>
+
+<div class="toast" id="toast">Marked as read</div>
+
+<script>
+const tabs=document.querySelectorAll('.tab');
+const cards=document.querySelectorAll('.card');
+const search=document.getElementById('search');
+const toast=document.getElementById('toast');
+
+// TAB FILTER
+tabs.forEach(t=>{
+  t.onclick=()=>{
+    tabs.forEach(x=>x.classList.remove('active'));
+    t.classList.add('active');
+
+    const type=t.dataset.type;
+
+    cards.forEach(c=>{
+      c.classList.toggle('hidden', type!=='all' && c.dataset.type!==type);
+    });
+  }
+});
+
+// SEARCH FILTER
+search.oninput=()=>{
+  let val=search.value.toLowerCase();
+
+  cards.forEach(c=>{
+    c.style.display=c.innerText.toLowerCase().includes(val)?'flex':'none';
+  });
+};
+
+// CLICK MARK AS READ
+cards.forEach(c=>{
+  c.onclick=()=>{
+    c.classList.remove('unread');
+    let dot=c.querySelector('.dot');
+    if(dot) dot.remove();
+
+    toast.classList.add('show');
+    setTimeout(()=>toast.classList.remove('show'),1500);
+  }
+});
+</script>
+
+</body>
+</html>

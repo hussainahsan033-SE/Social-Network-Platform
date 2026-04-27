@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Friends - SocialX</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+
+/* ===== GLOBAL ===== */
+body{
+  background:#F0F2F5;
+  font-family:'Inter',sans-serif;
+  color:#1F2937;
+}
+
+/* ===== CONTAINER ===== */
+.friends-page{
+  max-width:950px;
+  margin:30px auto;
+}
+
+/* ===== HEADER ===== */
+.page-header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  margin-bottom:20px;
+}
+
+.page-header h2{
+  font-size:24px;
+  font-weight:600;
+}
+
+.back-btn{
+  color:#4F7DF3;
+  text-decoration:none;
+  font-weight:500;
+}
+
+/* ===== SEARCH ===== */
+.search-box{
+  position:relative;
+  margin-bottom:20px;
+}
+
+.search-box i{
+  position:absolute;
+  left:15px;
+  top:50%;
+  transform:translateY(-50%);
+  color:#9CA3AF;
+}
+
+#friendSearch{
+  width:100%;
+  padding:12px 15px 12px 40px;
+  border-radius:12px;
+  border:1px solid #E5E7EB;
+  background:#F3F4F6;
+  outline:none;
+  transition:.2s;
+}
+
+#friendSearch:focus{
+  border-color:#4F7DF3;
+  background:#fff;
+}
+
+/* ===== TABS ===== */
+.friend-tabs{
+  display:flex;
+  gap:10px;
+  margin-bottom:25px;
+}
+
+.tab{
+  padding:8px 18px;
+  border-radius:999px;
+  border:none;
+  background:#E5E7EB;
+  cursor:pointer;
+  font-size:14px;
+  transition:.2s;
+}
+
+.tab.active{
+  background:#4F7DF3;
+  color:#fff;
+  box-shadow:0 4px 12px rgba(79,125,243,0.3);
+}
+
+/* ===== SECTION ===== */
+.friend-section{
+  margin-bottom:30px;
+}
+
+.friend-section h3{
+  font-size:15px;
+  color:#6B7280;
+  margin-bottom:12px;
+}
+
+/* ===== CARD ===== */
+.friend-card{
+  display:flex;
+  align-items:center;
+  gap:14px;
+  padding:14px;
+  border-radius:14px;
+  background:#fff;
+  border:1px solid #E5E7EB;
+  margin-bottom:12px;
+  box-shadow:0 2px 8px rgba(0,0,0,0.04);
+  transition:.25s;
+}
+
+.friend-card:hover{
+  transform:translateY(-3px);
+  box-shadow:0 6px 20px rgba(0,0,0,0.08);
+}
+
+/* ===== AVATAR ===== */
+.avatar{
+  position:relative;
+}
+
+.avatar img{
+  width:48px;
+  height:48px;
+  border-radius:50%;
+}
+
+.dot{
+  width:10px;
+  height:10px;
+  background:#22C55E;
+  border-radius:50%;
+  position:absolute;
+  bottom:3px;
+  right:3px;
+  border:2px solid #fff;
+}
+
+/* ===== TEXT ===== */
+.info h4{
+  font-size:15px;
+  margin-bottom:2px;
+}
+
+.info p{
+  font-size:12px;
+  color:#6B7280;
+}
+
+/* ===== MUTUAL AVATARS ===== */
+.mutual{
+  display:flex;
+  margin-top:5px;
+}
+
+.mutual img{
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  border:2px solid #fff;
+  margin-left:-6px;
+}
+
+/* ===== BUTTONS ===== */
+.friend-card button{
+  margin-left:auto;
+  padding:7px 14px;
+  border-radius:20px;
+  border:none;
+  cursor:pointer;
+  font-size:13px;
+  transition:.2s;
+}
+
+/* TYPES */
+button.primary{
+  background:#4F7DF3;
+  color:#fff;
+}
+
+button.danger{
+  background:#EF4444;
+  color:#fff;
+}
+
+button.secondary{
+  background:#E5E7EB;
+}
+
+/* HOVER */
+button:hover{
+  transform:scale(1.05);
+}
+
+/* ===== ACTION GROUP ===== */
+.actions{
+  margin-left:auto;
+  display:flex;
+  gap:8px;
+}
+
+</style>
+
+
+<section class="friends-page">
+
+  <div class="page-header">
+    <h2>Friends</h2>
+   <a href="index.html" class="back-btn">
+  <i class="fa fa-arrow-left"></i> Back
+</a>
+  </div>
+
+  <!-- SEARCH -->
+  <div class="search-box">
+    <i class="fa fa-search"></i>
+    <input type="text" id="friendSearch" placeholder="Search friends...">
+  </div>
+
+  <!-- TABS -->
+  <div class="friend-tabs">
+    <button class="tab active">All</button>
+    <button class="tab">Online</button>
+    <button class="tab">Requests</button>
+  </div>
+
+  <!-- REQUEST -->
+  <div class="friend-section">
+    <h3>Friend Requests</h3>
+
+    <div class="friend-card">
+      <div class="avatar">
+        <img src="https://i.pravatar.cc/100?img=10">
+      </div>
+
+      <div class="info">
+        <h4>Ali Raza</h4>
+        <p>5 mutual friends</p>
+
+        <div class="mutual">
+          <img src="https://i.pravatar.cc/20?img=1">
+          <img src="https://i.pravatar.cc/20?img=2">
+          <img src="https://i.pravatar.cc/20?img=3">
+        </div>
+      </div>
+
+      <div class="actions">
+        <button class="primary">Accept</button>
+        <button class="danger">Reject</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ALL -->
+  <div class="friend-section">
+    <h3>All Friends</h3>
+
+    <div class="friend-card">
+      <div class="avatar">
+        <img src="https://i.pravatar.cc/100?img=1">
+        <span class="dot"></span>
+      </div>
+
+      <div class="info">
+        <h4>Ali Khan</h4>
+        <p>Online</p>
+      </div>
+
+      <button class="secondary">Remove</button>
+    </div>
+
+    <div class="friend-card">
+      <div class="avatar">
+        <img src="https://i.pravatar.cc/100?img=2">
+      </div>
+
+      <div class="info">
+        <h4>Sara Ahmed</h4>
+        <p>Offline</p>
+      </div>
+
+      <button class="primary">Add</button>
+    </div>
+
+  </div>
+
+</section>

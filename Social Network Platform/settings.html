@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Settings - SocialX</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#4f8cff;
+  --bg:#f4f7fb;
+  --card:#fff;
+  --text:#1e293b;
+  --muted:#64748b;
+  --border:#e5e7eb;
+  --radius:14px;
+  --shadow:0 8px 25px rgba(0,0,0,0.08);
+}
+
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+body{background:var(--bg);color:var(--text);}
+
+/* TOPBAR */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 25px;
+  background:#fff;
+  border-bottom:1px solid var(--border);
+}
+.logo{font-weight:700;font-size:20px;color:var(--primary);}
+.back-btn{
+  text-decoration:none;
+  color:white;
+  background:var(--primary);
+  padding:8px 14px;
+  border-radius:10px;
+  font-size:13px;
+}
+
+/* LAYOUT */
+.container{
+  max-width:1100px;
+  margin:30px auto;
+  padding:0 15px;
+  display:flex;
+  gap:20px;
+}
+
+/* SIDEBAR */
+.sidebar{
+  width:250px;
+  position:sticky;
+  top:20px;
+  height:fit-content;
+}
+
+.side-item{
+  padding:12px;
+  border-radius:12px;
+  margin-bottom:8px;
+  cursor:pointer;
+  background:#fff;
+  display:flex;
+  gap:10px;
+  align-items:center;
+  transition:0.3s;
+}
+.side-item:hover,
+.side-item.active{
+  background:rgba(79,140,255,0.1);
+  color:var(--primary);
+}
+
+/* CONTENT */
+.content{
+  flex:1;
+}
+
+h2{margin-bottom:15px;}
+
+/* CARD */
+.card{
+  background:var(--card);
+  border-radius:var(--radius);
+  padding:18px;
+  box-shadow:var(--shadow);
+  margin-bottom:15px;
+}
+
+.section-title{
+  font-size:13px;
+  color:var(--muted);
+  margin-bottom:10px;
+  text-transform:uppercase;
+  letter-spacing:1px;
+}
+
+/* USER */
+.user-box{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.user-box img{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+}
+
+/* ITEM */
+.item{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 0;
+  border-bottom:1px solid var(--border);
+}
+.item:last-child{border:none;}
+.label{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  font-size:14px;
+}
+
+/* TOGGLE */
+.toggle{
+  width:40px;
+  height:20px;
+  background:#ddd;
+  border-radius:50px;
+  position:relative;
+  cursor:pointer;
+}
+.toggle::after{
+  content:'';
+  width:16px;
+  height:16px;
+  background:#fff;
+  position:absolute;
+  top:2px;
+  left:2px;
+  border-radius:50%;
+  transition:0.3s;
+}
+.toggle.active{background:var(--primary);}
+.toggle.active::after{left:22px;}
+
+input,select{
+  width:100%;
+  padding:10px;
+  border:1px solid var(--border);
+  border-radius:10px;
+  margin-top:8px;
+}
+
+button{
+  padding:10px 14px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:var(--primary);
+  color:white;
+}
+
+.danger{background:#ef4444;}
+.logo {
+  color: #000;
+}
+/* RESPONSIVE */
+@media(max-width:900px){
+  .container{flex-direction:column;}
+  .sidebar{width:100%;display:flex;overflow:auto;gap:10px;}
+  .side-item{flex:1;justify-content:center;}
+}
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">SocialX </div>
+  <a class="back-btn" href="index.html"><i class="fa fa-arrow-left"></i> Back</a>
+</div>
+
+<div class="container">
+
+  <!-- SIDEBAR -->
+  <div class="sidebar">
+    <div class="side-item active"><i class="fa fa-user"></i> Account</div>
+    <div class="side-item"><i class="fa fa-lock"></i> Security</div>
+    <div class="side-item"><i class="fa fa-bell"></i> Notifications</div>
+    <div class="side-item"><i class="fa fa-eye"></i> Privacy</div>
+    <div class="side-item"><i class="fa fa-palette"></i> Appearance</div>
+    <div class="side-item"><i class="fa fa-globe"></i> Language</div>
+    <div class="side-item"><i class="fa fa-circle-info"></i> Help</div>
+  </div>
+
+  <!-- CONTENT -->
+  <div class="content">
+
+    <h2>Account Settings</h2>
+
+    <!-- PROFILE -->
+    <div class="card">
+      <div class="section-title">PROFILE</div>
+      <div class="user-box">
+        <img src="Image\WhatsApp Image 2026-03-19 at 1.20.27 AM.jpeg">
+        <div>
+          <h3>Ahsan Hussain</h3>
+          <p style="color:var(--muted);font-size:13px;">@developer</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- BASIC INFO -->
+    <div class="card">
+      <div class="section-title">BASIC INFO</div>
+      <input placeholder="Full Name">
+      <input placeholder="Username">
+      <input placeholder="Email">
+      <button style="margin-top:10px;">Save Changes</button>
+    </div>
+
+    <!-- SECURITY -->
+    <div class="card">
+      <div class="section-title">SECURITY</div>
+      <div class="item">
+        <div class="label"><i class="fa fa-key"></i> Change Password</div>
+        <button>Update</button>
+      </div>
+      <div class="item">
+        <div class="label"><i class="fa fa-shield"></i> Two Factor Auth</div>
+        <div class="toggle" onclick="this.classList.toggle('active')"></div>
+      </div>
+    </div>
+
+    <!-- PRIVACY -->
+    <div class="card">
+      <div class="section-title">PRIVACY</div>
+      <div class="item">
+        <div class="label">Private Account</div>
+        <div class="toggle" onclick="this.classList.toggle('active')"></div>
+      </div>
+      <div class="item">
+        <div class="label">Show Online Status</div>
+        <div class="toggle active" onclick="this.classList.toggle('active')"></div>
+      </div>
+    </div>
+
+    <!-- NOTIFICATIONS -->
+    <div class="card">
+      <div class="section-title">NOTIFICATIONS</div>
+      <div class="item"><div class="label">Push Notifications</div><div class="toggle active"></div></div>
+      <div class="item"><div class="label">Email Alerts</div><div class="toggle"></div></div>
+      <div class="item"><div class="label">SMS Alerts</div><div class="toggle"></div></div>
+    </div>
+
+    <!-- APPEARANCE -->
+    <div class="card">
+      <div class="section-title">APPEARANCE</div>
+      <div class="item"><div class="label">Dark Mode</div><div class="toggle" onclick="document.body.classList.toggle('dark')"></div></div>
+      <div class="item"><div class="label">Compact Mode</div><div class="toggle"></div></div>
+    </div>
+
+    <!-- LANGUAGE -->
+    <div class="card">
+      <div class="section-title">LANGUAGE</div>
+      <select>
+        <option>English</option>
+        <option>Urdu</option>
+        <option>Hindi</option>
+      </select>
+    </div>
+
+    <!-- DANGER ZONE -->
+    <div class="card">
+      <div class="section-title">DANGER ZONE</div>
+      <button class="danger">Delete Account</button>
+      <button class="danger">Logout All Devices</button>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>

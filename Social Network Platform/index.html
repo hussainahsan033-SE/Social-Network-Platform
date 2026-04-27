@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SocialX Ultimate</title>
+<link rel="stylesheet" href="style.css">
+
+<!-- ICON LIBRARY -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- ================= TOP BAR ================= -->
+<header class="topbar">
+
+  <!-- LOGO -->
+  <div class="logo">SocialX</div>
+
+  <!-- SEARCH -->
+  <div class="search-box">
+    <i class="fa-solid fa-magnifying-glass"></i>
+    <input type="text" placeholder="Search...">
+  </div>
+
+  <!-- NAV ICONS -->
+  <div class="nav-right">
+
+    <div class="nav-icon active">
+      <i class="fa-solid fa-house"></i>
+    </div>
+
+    <!-- NOTIFICATIONS -->
+    <div class="nav-icon dropdown">
+      <i class="fa-solid fa-bell"></i>
+      <span class="badge">3</span>
+
+    <div class="dropdown-box">
+
+  <div class="notif-item">
+    <img src="https://i.pravatar.cc/40?img=1">
+    <div class="notif-content">
+      <p><strong>Ali Khan</strong> liked your post</p>
+      <span>2 min ago</span>
+    </div>
+  </div>
+
+  <div class="notif-item">
+    <img src="https://i.pravatar.cc/40?img=2">
+    <div class="notif-content">
+      <p><strong>Sara Ahmed</strong> followed you</p>
+      <span>10 min ago</span>
+    </div>
+  </div>
+
+  <div class="notif-item unread">
+  <img src="https://i.pravatar.cc/40?img=3">
+  
+  <div class="notif-content">
+    <p><strong>Ahmed Ali</strong> commented on your post</p>
+    <span>1 hour ago</span>
+  </div>
+</div>
+  
+
+</div>
+    </div>
+
+    <div class="nav-icon">
+      <i class="fa-solid fa-envelope"></i>
+      <span class="badge">2</span>
+    </div>
+
+    <!-- PROFILE -->
+    <div class="profile-menu dropdown">
+      <img src="Image\WhatsApp Image 2026-03-19 at 1.20.27 AM.jpeg">
+
+    <div class="dropdown-box profile-menu">
+
+  <div class="menu-item">
+    <i class="fa fa-user"></i>
+    <span>View Profile</span>
+  </div>
+
+  <div class="menu-item">
+    <i class="fa fa-cog"></i>
+    <span>Settings</span>
+  </div>
+
+  <div class="divider"></div>
+
+  <div class="menu-item logout">
+    <i class="fa fa-sign-out-alt"></i>
+    <span>Logout</span>
+  </div>
+
+</div>
+    </div>
+
+  </div>
+
+</header>
+
+<!-- ================= LAYOUT ================= -->
+<div class="container">
+
+  <!-- LEFT SIDEBAR -->
+  <aside class="left">
+
+    <div class="profile-card">
+      <div class="cover"></div>
+      <img src="Image\WhatsApp Image 2026-03-19 at 1.20.27 AM.jpeg">
+      <h2>Ahsan Hussain <span class="verified"></span></h2>
+      <p>@developer</p>
+
+      <div class="profile-stats">
+        <span>Posts 120</span>
+        <span>Followers 2.1K</span>
+        <span>Following 450</span>
+      </div>
+    </div>
+
+ <ul class="menu">
+
+  <li class="menu-item active">
+    <i class="fa-solid fa-house"></i>
+    <span>Feed</span>
+  </li>
+
+  <li class="menu-item"onclick="location.href='reels.html'">
+    <i class="fa-solid fa-video"></i>
+    <span>Reels</span>
+    <span class="badge">New</span>
+  </li>
+
+  <li class="menu-item" onclick="location.href='friends.html'">
+  <i class="fa-solid fa-user-group"></i>
+  <span>Friends</span>
+</li>
+
+  <li class="menu-item"onclick="location.href='groups.html'">
+    <i class="fa-solid fa-users"></i>
+    <span>Groups</span>
+  </li>
+
+  <li class="menu-item">
+    <i class="fa-solid fa-bookmark"></i>
+    <span>Saved</span>
+  </li>
+
+  <li class="menu-item"onclick="location.href='activity.html'">
+    <i class="fa-solid fa-chart-line"></i>
+    <span>Activity</span>
+  </li>
+
+  <li class="menu-item"onclick="location.href='settings.html'">
+    <i class="fa-solid fa-gear"></i>
+    <span>Settings</span>
+  </li>
+
+</ul>
+
+  </aside>
+
+  <!-- CENTER FEED -->
+  <main>
+
+    <!-- STORIES -->
+   <section class="stories">
+
+  <!-- ADD STORY -->
+  <div class="story-card add-story">
+    <img src="">
+    <span class="add-btn">+</span>
+    <p>Your Story</p>
+  </div>
+
+  <!-- STORY -->
+  <div class="story-card">
+    <div class="story-ring">
+      <img src="https://i.pravatar.cc/100?img=1">
+    </div>
+    <p>Ali</p>
+  </div>
+
+  <div class="story-card live">
+    <div class="story-ring">
+      <img src="https://i.pravatar.cc/100?img=2">
+    </div>
+    <span class="live-tag">LIVE</span>
+    <p>Sara</p>
+  </div>
+
+  <div class="story-card">
+    <div class="story-ring">
+      <img src="https://i.pravatar.cc/100?img=3">
+    </div>
+    <p>Ahmed</p>
+  </div>
+
+  <div class="story-card">
+    <div class="story-ring viewed">
+      <img src="https://i.pravatar.cc/100?img=4">
+    </div>
+    <p>Hassan</p>
+  </div>
+
+</section>
+
+    <!-- POST COMPOSER -->
+    <section class="composer">
+
+      <textarea placeholder="Share your thoughts..."></textarea>
+
+      <div class="composer-tools">
+        <input placeholder="#tags">
+        <select>
+          <option>Public</option>
+          <option>Friends</option>
+          <option>Only Me</option>
+        </select>
+      </div>
+
+      <div class="composer-actions">
+        <button><i class="fa-solid fa-image"></i> Image</button>
+        <button><i class="fa-solid fa-video"></i> Video</button>
+        <button><i class="fa-solid fa-location-dot"></i> Location</button>
+      </div>
+
+      <button class="post-btn">Publish</button>
+
+    </section>
+
+    <!-- FILTER -->
+    <div class="filters">
+      <button>All</button>
+      <button>Tech</button>
+      <button>Sports</button>
+      <button>Entertainment</button>
+    </div>
+
+    <!-- POST -->
+    <section class="post">
+
+  <!-- POST HEADER -->
+  <div class="post-header">
+
+    <div class="post-user">
+      <img src="https://i.pravatar.cc/50">
+
+      <div>
+        <h4>Ali Khan <span class="verified"></span></h4>
+        <span class="time">1 min ago</span>
+      </div>
+    </div>
+
+    <div class="post-menu">
+      <i class="fa-solid fa-ellipsis"></i>
+    </div>
+
+  </div>
+
+  <!-- CAPTION -->
+  <div class="post-caption">
+    Building a full social network system from scratch. This is getting insane 🚀
+    <span class="tag">#webdev</span>
+  </div>
+
+  <!-- MEDIA -->
+  <div class="post-media">
+    <img src="Image\post1.png">
+  </div>
+
+  <!-- REACTIONS -->
+  <div class="post-stats">
+    <span>👍 2.1K</span>
+    <span>❤️ 980</span>
+    <span>💬 320</span>
+    <span>🔁 45</span>
+    <span>👁 12K</span>
+  </div>
+
+  <!-- ACTIONS -->
+  <div class="post-actions">
+
+    <button>
+      <i class="fa-regular fa-thumbs-up"></i> Like
+    </button>
+
+    <button>
+      <i class="fa-regular fa-comment"></i> Comment
+    </button>
+
+    <button>
+      <i class="fa-solid fa-share"></i> Share
+    </button>
+
+    <button>
+      <i class="fa-regular fa-bookmark"></i> Save
+    </button>
+
+  </div>
+
+  <!-- COMMENT PREVIEW -->
+  <div class="post-comments">
+
+    <div class="comment">
+      <b>Sara:</b> This is amazing 🔥
+    </div>
+
+    <div class="comment">
+      <b>Ahmed:</b> Teach me this!
+    </div>
+
+  </div>
+
+</section>
+
+<!-- ================= POST 2 (TEXT POST) ================= -->
+<section class="post">
+
+  <div class="post-header">
+    <div class="post-user">
+      <img src="https://i.pravatar.cc/51">
+      <div>
+        <h4>Sara Ahmed <span class="verified"></span></h4>
+        <span class="time">10 min ago</span>
+      </div>
+    </div>
+
+    <div class="post-menu">
+      <i class="fa-solid fa-ellipsis"></i>
+    </div>
+  </div>
+
+  <div class="post-caption">
+    Just finished my UI/UX project. Clean design matters more than complex code.
+    <span class="tag">#design</span>
+  </div>
+
+  <div class="post-stats">
+    <span>👍 1.2K</span>
+    <span>💬 210</span>
+    <span>🔁 34</span>
+    <span>👁 5.1K</span>
+  </div>
+
+  <div class="post-actions">
+    <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+    <button><i class="fa-regular fa-comment"></i> Comment</button>
+    <button><i class="fa-solid fa-share"></i> Share</button>
+  </div>
+
+</section>
+
+
+<!-- ================= POST 3 (VIDEO STYLE) ================= -->
+<section class="post">
+
+  <div class="post-header">
+    <div class="post-user">
+      <img src="https://i.pravatar.cc/52">
+      <div>
+        <h4>Ahmed Ali</h4>
+        <span class="time">30 min ago</span>
+      </div>
+    </div>
+
+    <div class="post-menu">
+      <i class="fa-solid fa-ellipsis"></i>
+    </div>
+  </div>
+
+  <div class="post-caption">
+    Watch how I built a full login system in 5 minutes 🚀
+    <span class="tag">#coding</span>
+  </div>
+
+  <div class="post-media">
+    <img src="Image\post2.png">
+  </div>
+
+  <div class="post-stats">
+    <span>👍 3.4K</span>
+    <span>💬 540</span>
+    <span>🔁 120</span>
+    <span>👁 18K</span>
+  </div>
+
+  <div class="post-actions">
+    <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+    <button><i class="fa-regular fa-comment"></i> Comment</button>
+    <button><i class="fa-solid fa-share"></i> Share</button>
+    <button><i class="fa-regular fa-bookmark"></i> Save</button>
+  </div>
+
+</section>
+
+
+<!-- ================= POST 4 (SHARED POST STYLE) ================= -->
+<section class="post">
+
+  <div class="post-header">
+    <div class="post-user">
+      <img src="https://i.pravatar.cc/53">
+      <div>
+        <h4>Hassan Raza</h4>
+        <span class="time">1 hr ago</span>
+      </div>
+    </div>
+
+    <div class="post-menu">
+      <i class="fa-solid fa-ellipsis"></i>
+    </div>
+  </div>
+
+  <div class="post-caption">
+    Shared a post:
+  </div>
+
+  <div class="post" style="margin-top:10px; background: rgba(255,255,255,0.02);">
+    <h4>Tech World</h4>
+    <p>AI is changing software development forever.</p>
+  </div>
+
+  <div class="post-stats">
+    <span>👍 890</span>
+    <span>💬 120</span>
+    <span>👁 9K</span>
+  </div>
+
+  <div class="post-actions">
+    <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+    <button><i class="fa-regular fa-comment"></i> Comment</button>
+    <button><i class="fa-solid fa-share"></i> Share</button>
+  </div>
+
+</section>
+
+
+<!-- ================= POST 5 (IMAGE HEAVY POST) ================= -->
+<section class="post">
+
+  <div class="post-header">
+    <div class="post-user">
+      <img src="https://i.pravatar.cc/54">
+      <div>
+        <h4>Ali Khan</h4>
+        <span class="time">2 hr ago</span>
+      </div>
+    </div>
+
+    <div class="post-menu">
+      <i class="fa-solid fa-ellipsis"></i>
+    </div>
+  </div>
+
+  <div class="post-caption">
+    Working on a full SaaS dashboard UI 🔥
+    <span class="tag">#frontend</span>
+  </div>
+
+  <div class="post-media">
+    <img src="Image\post4.webp">
+  </div>
+
+  <div class="post-stats">
+    <span>👍 4.8K</span>
+    <span>💬 670</span>
+    <span>🔁 210</span>
+    <span>👁 25K</span>
+  </div>
+
+  <div class="post-actions">
+    <button><i class="fa-regular fa-thumbs-up"></i> Like</button>
+    <button><i class="fa-regular fa-comment"></i> Comment</button>
+    <button><i class="fa-solid fa-share"></i> Share</button>
+    <button><i class="fa-regular fa-bookmark"></i> Save</button>
+  </div>
+
+</section>
+
+    <!-- LOADING -->
+    <div class="skeleton-post"></div>
+    <div class="skeleton-post"></div>
+    
+
+  </main>
+
+  <!-- RIGHT PANEL -->
+  <aside class="right">
+
+    <!-- SUGGESTIONS -->
+<div class="box suggestions">
+
+  <div class="box-header">
+    <h3>People You May Know</h3>
+    <a href="#">See all</a>
+  </div>
+
+  <!-- USER CARD -->
+  <div class="suggestion-card">
+    <img src="https://i.pravatar.cc/60?img=1">
+
+    <div class="user-info">
+      <h4>Sarah Khan <span class="verified"></span></h4>
+      <p>Frontend Developer</p>
+      <span class="mutual">8 mutual connections</span>
+    </div>
+
+    <button class="follow-btn">Follow</button>
+  </div>
+
+  <div class="suggestion-card">
+    <img src="https://i.pravatar.cc/60?img=2">
+
+    <div class="user-info">
+      <h4>Ahmed Ali</h4>
+      <p>UI Designer</p>
+      <span class="mutual">3 mutual connections</span>
+    </div>
+
+    <button class="follow-btn">Follow</button>
+  </div>
+
+  <div class="suggestion-card">
+    <img src="https://i.pravatar.cc/60?img=3">
+
+    <div class="user-info">
+      <h4>Hassan Raza</h4>
+      <p>Software Engineer</p>
+      <span class="mutual">12 mutual connections</span>
+    </div>
+
+    <button class="follow-btn">Follow</button>
+  </div>
+
+</div>
+
+    <!-- TRENDING -->
+    <div class="box">
+      <h3>Trending Topics</h3>
+      <p>#AI</p>
+      <p>#WebDevelopment</p>
+      <p>#Startups</p>
+    </div>
+
+    <!-- REELS -->
+   <div class="box reels">
+
+  <div class="box-header">
+    <h3>Reels</h3>
+    <a href="#">Explore</a>
+  </div>
+
+  <!-- REEL CARD -->
+  <div class="reel-card">
+
+    <video src="https://www.w3schools.com/html/mov_bbb.mp4" muted loop></video>
+
+    <!-- OVERLAY -->
+    <div class="reel-overlay">
+
+      <!-- USER INFO -->
+      <div class="reel-user">
+        <img src="https://i.pravatar.cc/40">
+        <div>
+          <h4>Ali Khan</h4>
+          <p>AI Coding Tips</p>
+        </div>
+      </div>
+
+      <!-- ACTIONS -->
+      <div class="reel-actions">
+        <button>❤ 2.1K</button>
+        <button>💬 320</button>
+        <button>↗ Share</button>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- SECOND REEL -->
+  <div class="reel-card">
+    <video src="https://www.w3schools.com/html/movie.mp4" muted loop></video>
+
+    <div class="reel-overlay">
+      <div class="reel-user">
+        <img src="https://i.pravatar.cc/41">
+        <div>
+          <h4>Sara</h4>
+          <p>Web Dev Tricks</p>
+        </div>
+      </div>
+
+      <div class="reel-actions">
+        <button>❤ 980</button>
+        <button>💬 120</button>
+        <button>↗ Share</button>
+      </div>
+    </div>
+
+  </div>
+
+</div>
+
+    <!-- PROFILE VIEWS -->
+   <div class="box profile-views">
+
+  <div class="box-header">
+    <h3>Profile Analytics</h3>
+    <span class="range">Last 7 days</span>
+  </div>
+
+  <!-- MAIN STAT -->
+  <div class="views-main">
+    <h2>1,240</h2>
+    <p>Profile Views</p>
+    <span class="trend up">+18.5%</span>
+  </div>
+
+  <!-- MINI CHART -->
+  <div class="mini-chart">
+    <div style="height:30%"></div>
+    <div style="height:60%"></div>
+    <div style="height:45%"></div>
+    <div style="height:80%"></div>
+    <div style="height:55%"></div>
+    <div style="height:90%"></div>
+    <div style="height:70%"></div>
+  </div>
+
+  <!-- BREAKDOWN -->
+  <div class="views-breakdown">
+    <div>
+      <span>Today</span>
+      <b>210</b>
+    </div>
+
+    <div>
+      <span>This Week</span>
+      <b>890</b>
+    </div>
+
+    <div>
+      <span>This Month</span>
+      <b>3.2K</b>
+    </div>
+  </div>
+
+  <!-- VIEWERS -->
+  <div class="viewers">
+    <img src="https://i.pravatar.cc/30?img=1">
+    <img src="https://i.pravatar.cc/30?img=2">
+    <img src="https://i.pravatar.cc/30?img=3">
+    <img src="https://i.pravatar.cc/30?img=4">
+    <span>+120 more</span>
+  </div>
+
+</div>
+
+    <!-- CHAT -->
+   <div class="chat-box">
+
+  <div class="box-header">
+    <h3>Inbox</h3>
+    <a href="#">Open Chat</a>
+  </div>
+
+  <!-- CHAT USER -->
+  <div class="chat-user active">
+
+    <div class="chat-left">
+      <img src="https://i.pravatar.cc/40?img=1">
+      <span class="online-dot"></span>
+    </div>
+
+    <div class="chat-info">
+      <h4>Ali</h4>
+      <p>Sent you a new message...</p>
+    </div>
+
+    <span class="time">2m</span>
+
+    <span class="unread">2</span>
+
+  </div>
+
+  <div class="chat-user">
+
+    <div class="chat-left">
+      <img src="https://i.pravatar.cc/40?img=2">
+    </div>
+
+    <div class="chat-info">
+      <h4>Sara</h4>
+      <p>Okay 👍</p>
+    </div>
+
+    <span class="time">10m</span>
+
+  </div>
+
+  <div class="chat-user">
+
+    <div class="chat-left">
+      <img src="https://i.pravatar.cc/40?img=3">
+      <span class="online-dot"></span>
+    </div>
+
+    <div class="chat-info">
+      <h4>Ahmed</h4>
+      <p>Let’s work on project</p>
+    </div>
+
+    <span class="time">1h</span>
+
+  </div>
+
+</div>
+    <!-- ADS -->
+  <div class="box sponsored">
+
+  <div class="box-header">
+    <h3>Sponsored</h3>
+    <a href="#">Ad Preferences</a>
+  </div>
+
+  <!-- AD CARD -->
+  <div class="ad-card">
+
+    <img src="Image\webdev.jpg" class="ad-image">
+
+    <div class="ad-content">
+      <h4>Learn Web Development</h4>
+      <p>Become a pro developer in 30 days with hands-on projects.</p>
+
+      <button class="ad-btn">Learn More</button>
+    </div>
+
+  </div>
+
+  <!-- AD CARD 2 -->
+  <div class="ad-card">
+
+    <img src="Image\AI.png" class="ad-image">
+
+    <div class="ad-content">
+      <h4>AI Tools for Developers</h4>
+      <p>Boost your productivity using modern AI coding tools.</p>
+
+      <button class="ad-btn">Try Now</button>
+    </div>
+
+  </div>
+
+</div>
+
+  </aside>
+
+</div>
+
+<!-- FLOAT BUTTON -->
+<!-- ================= MESSENGER BUTTON ================= -->
+<button class="messenger-btn" id="msgBtn">
+  <i class="fa-solid fa-comment-dots"></i>
+</button>
+
+<!-- ================= CHAT BOX ================= -->
+<div class="chat-box" id="chatBox">
+
+  <div class="box-header">
+    <h3>Inbox</h3>
+    <span style="cursor:pointer;" id="closeChat">✖</span>
+  </div>
+
+  <div class="chat-user">
+    <img src="https://i.pravatar.cc/40?img=1">
+    <div>
+      <h4>Ali</h4>
+      <p>Hey 👋</p>
+    </div>
+  </div>
+
+  <div class="chat-user">
+    <img src="https://i.pravatar.cc/40?img=2">
+    <div>
+      <h4>Sara</h4>
+      <p>Okay 👍</p>
+    </div>
+  </div>
+
+</div>
+
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav">
+  <i class="fa-solid fa-house"></i>
+  <i class="fa-solid fa-video"></i>
+  <i class="fa-solid fa-plus"></i>
+  <i class="fa-solid fa-envelope"></i>
+  <i class="fa-solid fa-user"></i>
+</div>
+
+<script src="script.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Groups - SocialX</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+<style>
+:root{
+  --primary:#3b82f6;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#0f172a;
+  --muted:#64748b;
+  --border:#e5e7eb;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(0,0,0,0.08);
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Poppins, sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+}
+
+/* TOPBAR */
+.topbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:14px 20px;
+  background:#fff;
+  border-bottom:1px solid var(--border);
+  position:sticky;
+  top:0;
+}
+
+.logo{
+  font-size:20px;
+  font-weight:400;
+  color:#111;
+}
+
+.back-btn{
+  background:var(--primary);
+  color:#fff;
+  padding:8px 12px;
+  border-radius:10px;
+  text-decoration:none;
+  font-size:13px;
+}
+
+.container{
+  max-width:1000px;
+  margin:20px auto;
+  padding:0 15px;
+}
+
+h2{
+  font-weight:400;
+  margin-bottom:10px;
+}
+
+/* SEARCH */
+.search{
+  width:100%;
+  padding:10px;
+  border-radius:10px;
+  border:1px solid var(--border);
+  margin-bottom:15px;
+  outline:none;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(250px, 1fr));
+  gap:15px;
+}
+
+/* GROUP CARD */
+.card{
+  background:#fff;
+  border-radius:14px;
+  box-shadow:var(--shadow);
+  overflow:hidden;
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-4px);
+}
+
+.cover{
+  height:90px;
+  background:linear-gradient(135deg, #3b82f6, #8b5cf6);
+}
+
+.card-body{
+  padding:12px;
+  position:relative;
+}
+
+.group-img{
+  width:60px;
+  height:60px;
+  border-radius:50%;
+  border:3px solid #fff;
+  margin-top:-30px;
+  object-fit:cover;
+}
+
+.title{
+  font-size:15px;
+  margin-top:8px;
+  font-weight:400;
+}
+
+.meta{
+  font-size:12px;
+  color:var(--muted);
+  margin-top:4px;
+}
+
+.btn{
+  margin-top:10px;
+  width:100%;
+  padding:8px;
+  border:none;
+  border-radius:10px;
+  cursor:pointer;
+  background:var(--primary);
+  color:#fff;
+  transition:0.3s;
+}
+
+.btn:hover{
+  background:#2563eb;
+}
+
+.btn.joined{
+  background:#e5e7eb;
+  color:#111;
+}
+
+/* TAGS */
+.tag{
+  display:inline-block;
+  font-size:11px;
+  background:#eff6ff;
+  color:var(--primary);
+  padding:3px 8px;
+  border-radius:20px;
+  margin-top:6px;
+}
+
+/* TOP GROUPS */
+.top{
+  margin:20px 0;
+  display:flex;
+  gap:10px;
+  overflow-x:auto;
+}
+
+.top::-webkit-scrollbar{display:none;}
+
+.top-item{
+  min-width:180px;
+  background:#fff;
+  padding:10px;
+  border-radius:12px;
+  box-shadow:var(--shadow);
+}
+
+.top-item h4{
+  font-size:13px;
+  font-weight:400;
+}
+
+.top-item p{
+  font-size:11px;
+  color:var(--muted);
+}
+
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="logo">SocialX </div>
+  <a class="back-btn" href="index.html"><i class="fa fa-arrow-left"></i> Back</a>
+</div>
+
+<div class="container">
+
+<h2>Discover Groups</h2>
+
+<input class="search" id="search" placeholder="Search groups...">
+
+<!-- TOP GROUPS -->
+<div class="top">
+  <div class="top-item">
+    <h4>🔥 Developers Hub</h4>
+    <p>12.4K members</p>
+  </div>
+  <div class="top-item">
+    <h4>💡 UI Designers</h4>
+    <p>8.1K members</p>
+  </div>
+  <div class="top-item">
+    <h4>🚀 Startup World</h4>
+    <p>15K members</p>
+  </div>
+</div>
+
+<div class="grid" id="grid">
+
+  <div class="card">
+    <div class="cover"></div>
+    <div class="card-body">
+      <img class="group-img" src="https://i.pravatar.cc/100?img=1">
+      <div class="title">Frontend Developers</div>
+      <div class="meta">5.2K members • Active community</div>
+      <span class="tag">#coding</span>
+      <button class="btn">Join Group</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="cover"></div>
+    <div class="card-body">
+      <img class="group-img" src="https://i.pravatar.cc/100?img=2">
+      <div class="title">UI/UX Designers</div>
+      <div class="meta">8.9K members • Design talks</div>
+      <span class="tag">#design</span>
+      <button class="btn">Join Group</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="cover"></div>
+    <div class="card-body">
+      <img class="group-img" src="https://i.pravatar.cc/100?img=3">
+      <div class="title">AI & Machine Learning</div>
+      <div class="meta">10K members • AI discussions</div>
+      <span class="tag">#ai</span>
+      <button class="btn">Join Group</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="cover"></div>
+    <div class="card-body">
+      <img class="group-img" src="https://i.pravatar.cc/100?img=4">
+      <div class="title">Startup Founders</div>
+      <div class="meta">6.7K members • Business ideas</div>
+      <span class="tag">#startup</span>
+      <button class="btn">Join Group</button>
+    </div>
+  </div>
+
+</div>
+
+</div>
+
+<script>
+const search=document.getElementById('search');
+const cards=document.querySelectorAll('.card');
+
+search.addEventListener('input',()=>{
+  const val=search.value.toLowerCase();
+
+  cards.forEach(c=>{
+    c.style.display=c.innerText.toLowerCase().includes(val)?'block':'none';
+  });
+});
+
+// JOIN BUTTON TOGGLE
+const buttons=document.querySelectorAll('.btn');
+
+buttons.forEach(btn=>{
+  btn.addEventListener('click',()=>{
+    if(btn.classList.contains('joined')){
+      btn.classList.remove('joined');
+      btn.innerText='Join Group';
+    }else{
+      btn.classList.add('joined');
+      btn.innerText='Joined';
+    }
+  });
+});
+</script>
+
+</body>
+</html>
